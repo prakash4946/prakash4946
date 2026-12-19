@@ -36,3 +36,25 @@ tests, a README, and metrics from an actual run in `results.json`.
 16. [time-series-lstm-forecasting](https://github.com/prakash4946/time-series-lstm-forecasting) — LSTM forecaster vs baselines, honest comparison
 17. [autoencoder-denoising](https://github.com/prakash4946/autoencoder-denoising) — denoising autoencoder, 86.7% MSE reduction
 18. [gan-image-generation](https://github.com/prakash4946/gan-image-generation) — WGAN in NumPy, all 4 modes covered
+
+## Phase 3 — NLP, LLMs and RAG
+19. [named-entity-recognition](https://github.com/prakash4946/named-entity-recognition) — Viterbi BIO tagging, entity F1 0.906
+20. [text-summarization](https://github.com/prakash4946/text-summarization) — TextRank vs centroid, ROUGE from scratch
+21. [question-answering-system](https://github.com/prakash4946/question-answering-system) — BM25 + extractive span reader
+22. [rag-document-chatbot](https://github.com/prakash4946/rag-document-chatbot) — chunking, vector store, cited grounded answers
+23. [llm-finetuning-lora](https://github.com/prakash4946/llm-finetuning-lora) — LoRA from scratch, merge-equivalence verified
+24. [prompt-engineering-eval](https://github.com/prakash4946/prompt-engineering-eval) — prompt variants, bootstrap CIs (mock model, labelled)
+25. [semantic-search-engine](https://github.com/prakash4946/semantic-search-engine) — hybrid retrieval + reranking, NDCG@10 0.922
+26. [ai-code-reviewer](https://github.com/prakash4946/ai-code-reviewer) — AST static analysis, F1 0.955 on labelled snippets
+27. [multi-agent-research-assistant](https://github.com/prakash4946/multi-agent-research-assistant) — planner/researcher/writer with citation tracking
+
+## Phase 4 — Advanced / production AI
+28. [mlops-pipeline](https://github.com/prakash4946/mlops-pipeline) — staged pipeline, quality gates, hashed model registry
+29. [model-serving-api](https://github.com/prakash4946/model-serving-api) — HTTP prediction service, measured load test
+30. [feature-store-demo](https://github.com/prakash4946/feature-store-demo) — point-in-time-correct joins, zero leakage
+31. [drift-monitoring](https://github.com/prakash4946/drift-monitoring) — PSI/KS drift detection, F1 0.947 on simulated windows
+32. [recommender-system-production](https://github.com/prakash4946/recommender-system-production) — two-tower retrieval + ranking
+33. [computer-vision-edge](https://github.com/prakash4946/computer-vision-edge) — int8 quantisation + pruning trade-offs
+34. [reinforcement-learning-agent](https://github.com/prakash4946/reinforcement-learning-agent) — DQN from scratch, 100% goal rate vs 19% random
+35. [multimodal-ai-app](https://github.com/prakash4946/multimodal-ai-app) — vision+text fusion, cross-modal retrieval
+36. [ai-portfolio-capstone](https://github.com/prakash4946/ai-portfolio-capstone) — end-to-end support-ticket AI product demo
