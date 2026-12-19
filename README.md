@@ -1,19 +1,37 @@
 ![prakash4946 — ML to Advanced AI](assets/banner.jpg)
 
-# Hi, I'm prakash4946 👋
+# Hi, I'm Prakash 👋
 
-### AI & ML Builder · NLP · Computer Vision · LLMs & RAG · Production AI
+### Prakash, AI Engineer — Agent Engineering & Sandbox Optimization
+
+#### NLP · Computer Vision · LLMs & RAG · Production AI
 
 [![GitHub](https://img.shields.io/badge/GitHub-prakash4946-181717?style=for-the-badge&logo=github)](https://github.com/prakash4946)
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-prakash4946-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/prakash4946)
 [![Projects](https://img.shields.io/badge/Projects-36-7C3AED?style=for-the-badge)](#phase-1--ml-foundations)
 [![Tests](https://img.shields.io/badge/Tests-257%20passing-22C55E?style=for-the-badge)](#how-to-run-any-project)
+[![Hashnode](https://img.shields.io/badge/Hashnode-Blog-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://prakash4946.hashnode.dev)
+[![DEV](https://img.shields.io/badge/DEV-Blog-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/prakash4946)
+[![Medium](https://img.shields.io/badge/Medium-Blog-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@prakash4946)
+[![Substack](https://img.shields.io/badge/Substack-Newsletter-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://prakash4946.substack.com)
 
 Machine learning to advanced AI portfolio: 36 small, runnable projects built
 from first principles (NumPy / pandas / stdlib where feasible), each with
 tests, a README, and metrics from an actual run in `results.json`.
 Models and datasets live on [Hugging Face](https://huggingface.co/prakash4946);
 full code lives here.
+
+## ✍️ Writing — Agent Engineering & Sandbox Optimization
+
+I write about agent harnesses, sandbox management, software factories, RAG, evals, and production AI — synced across all four blogs, with code here and models/datasets on Hugging Face:
+
+- 📘 **Hashnode:** [prakash4946.hashnode.dev](https://prakash4946.hashnode.dev)
+- 👩‍💻 **DEV:** [dev.to/prakash4946](https://dev.to/prakash4946)
+- ✒️ **Medium:** [medium.com/@prakash4946](https://medium.com/@prakash4946)
+- 📬 **Substack:** [prakash4946.substack.com](https://prakash4946.substack.com)
+- 🤗 **Models & datasets:** [huggingface.co/prakash4946](https://huggingface.co/prakash4946)
+
+Latest: [Building a Universal Software Factory](https://prakash4946.hashnode.dev/building-a-universal-software-factory-a-verifier-first-agentic-coding-harness) · [RAG Document Chatbot Lessons](https://prakash4946.hashnode.dev/rag-document-chatbot-retrieval-grounding-and-evaluation-lessons)
 
 ## ⭐ Featured projects
 - 🏭 **[universal-software-factory](https://github.com/prakash4946/universal-software-factory)** — advanced agentic coding harness: spec → verified software, self-repair, guardrails, evals, traces
