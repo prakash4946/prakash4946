@@ -16,6 +16,7 @@ Models and datasets live on [Hugging Face](https://huggingface.co/prakash4946);
 full code lives here.
 
 ## ⭐ Featured projects
+- 🏭 **[universal-software-factory](https://github.com/prakash4946/universal-software-factory)** — advanced agentic coding harness: spec → verified software, self-repair, guardrails, evals, traces
 - [rag-document-chatbot](https://github.com/prakash4946/rag-document-chatbot) — chunking, vector store, cited grounded answers
 - [llm-finetuning-lora](https://github.com/prakash4946/llm-finetuning-lora) — LoRA from scratch, merge-equivalence verified
 - [semantic-search-engine](https://github.com/prakash4946/semantic-search-engine) — hybrid retrieval + reranking, NDCG@10 0.922
