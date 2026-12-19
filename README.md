@@ -1,8 +1,27 @@
-# Hi, I'm prakash4946
+![prakash4946 — ML to Advanced AI](assets/banner.jpg)
+
+# Hi, I'm prakash4946 👋
+
+### AI & ML Builder · NLP · Computer Vision · LLMs & RAG · Production AI
+
+[![GitHub](https://img.shields.io/badge/GitHub-prakash4946-181717?style=for-the-badge&logo=github)](https://github.com/prakash4946)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-prakash4946-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/prakash4946)
+[![Projects](https://img.shields.io/badge/Projects-36-7C3AED?style=for-the-badge)](#phase-1--ml-foundations)
+[![Tests](https://img.shields.io/badge/Tests-257%20passing-22C55E?style=for-the-badge)](#how-to-run-any-project)
 
 Machine learning to advanced AI portfolio: 36 small, runnable projects built
 from first principles (NumPy / pandas / stdlib where feasible), each with
 tests, a README, and metrics from an actual run in `results.json`.
+Models and datasets live on [Hugging Face](https://huggingface.co/prakash4946);
+full code lives here.
+
+## ⭐ Featured projects
+- [rag-document-chatbot](https://github.com/prakash4946/rag-document-chatbot) — chunking, vector store, cited grounded answers
+- [llm-finetuning-lora](https://github.com/prakash4946/llm-finetuning-lora) — LoRA from scratch, merge-equivalence verified
+- [semantic-search-engine](https://github.com/prakash4946/semantic-search-engine) — hybrid retrieval + reranking, NDCG@10 0.922
+- [mlops-pipeline](https://github.com/prakash4946/mlops-pipeline) — staged pipeline, quality gates, hashed model registry
+- [recommender-system-production](https://github.com/prakash4946/recommender-system-production) — two-tower retrieval + ranking
+- [ai-portfolio-capstone](https://github.com/prakash4946/ai-portfolio-capstone) — end-to-end support-ticket AI product demo
 
 > Honesty note: demos use synthetic data, labelled as such in every repo.
 > Heavy topics (transformers, detection, segmentation, LoRA, multimodal)
@@ -16,7 +35,7 @@ tests, a README, and metrics from an actual run in `results.json`.
 - Production AI: MLOps pipelines, model serving, feature stores, drift monitoring, edge compression, RL, multimodal retrieval
 
 ## Phase 1 — ML foundations
-1. [house-price-regression](https://github.com/prakash4946/house-price-regression) — ridge regression, R² 0.909
+1. house-price-regression *(private)* — ridge regression, R² 0.909
 2. [customer-churn-classifier](https://github.com/prakash4946/customer-churn-classifier) — class-weighted logistic regression, ROC-AUC 0.814
 3. [credit-risk-scoring](https://github.com/prakash4946/credit-risk-scoring) — boosted stumps, calibration + fairness audit, AUC 0.746
 4. [sales-forecasting](https://github.com/prakash4946/sales-forecasting) — Holt-Winters vs lag ridge, MAPE 7.3%
