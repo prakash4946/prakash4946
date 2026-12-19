@@ -58,3 +58,15 @@ tests, a README, and metrics from an actual run in `results.json`.
 34. [reinforcement-learning-agent](https://github.com/prakash4946/reinforcement-learning-agent) — DQN from scratch, 100% goal rate vs 19% random
 35. [multimodal-ai-app](https://github.com/prakash4946/multimodal-ai-app) — vision+text fusion, cross-modal retrieval
 36. [ai-portfolio-capstone](https://github.com/prakash4946/ai-portfolio-capstone) — end-to-end support-ticket AI product demo
+
+## How to run any project
+```bash
+git clone https://github.com/prakash4946/<project>.git
+cd <project>
+pip install -r requirements.txt
+python3 train.py   # or demo.py — see each README
+python3 -m unittest discover -s tests
+```
+
+Each repo's `results.json` holds the metrics from the run quoted in its
+README, and limitations / scale-up requirements are stated per project.
