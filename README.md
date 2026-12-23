@@ -35,6 +35,7 @@ Latest: [Building a Universal Software Factory](https://prakash4946.hashnode.dev
 
 ## ⭐ Featured projects
 - 🏭 **[universal-software-factory](https://github.com/prakash4946/universal-software-factory)** — advanced agentic coding harness: spec → verified software, self-repair, guardrails, evals, traces
+- 🧠 **[ai-system-design-hands-on](https://github.com/prakash4946/ai-system-design-hands-on)** — system design for AI applications, hands-on: 6 detailed use cases (RAG, inference gateway, coding-agent sandbox, recommender, fraud, support AI), capacity math, failure modes, evals + 8 runnable labs
 - [rag-document-chatbot](https://github.com/prakash4946/rag-document-chatbot) — chunking, vector store, cited grounded answers
 - [llm-finetuning-lora](https://github.com/prakash4946/llm-finetuning-lora) — LoRA from scratch, merge-equivalence verified
 - [semantic-search-engine](https://github.com/prakash4946/semantic-search-engine) — hybrid retrieval + reranking, NDCG@10 0.922
